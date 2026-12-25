@@ -1,0 +1,45 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "synter-analytics",
+  "displayName": "Synter Marketing Analytics",
+  "version": "1.0.0",
+  "description": "Read-only marketing analytics across ad platforms, GA4, Search Console, PostHog, Mixpanel, and CRMs. Reports spend, conversions, CPA, ROAS, attribution, tracking health, and AI search visibility. Never changes your accounts.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Show spend, conversions, CPA, and ROAS by channel for the last 30 days with a blended total",
+    "Audit conversion tracking, pixel health, and CAPI parity across my connected ad accounts and GA4",
+    "Find non-converting ad spend, wasted search terms, and creative fatigue across my campaigns"
+  ],
+  "author": {
+    "name": "Synter",
+    "email": "joel@synterai.com",
+    "url": "https://synterai.com"
+  },
+  "homepage": "https://synterai.com/integrations/antigravity",
+  "repository": "https://github.com/Synter-Media-AI/synter-analytics-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "synter",
+    "marketing-analytics",
+    "advertising-analytics",
+    "cross-channel-reporting",
+    "attribution",
+    "roas",
+    "cpa",
+    "google-ads",
+    "meta-ads",
+    "linkedin-ads",
+    "microsoft-ads",
+    "reddit-ads",
+    "apple-ads",
+    "stackadapt",
+    "ga4",
+    "search-console",
+    "posthog",
+    "mixpanel",
+    "conversion-tracking",
+    "pixel-audit",
+    "ai-visibility",
+    "read-only"
+  ]
+}

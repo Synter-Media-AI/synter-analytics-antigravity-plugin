@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "synter-ro": {
+      "serverUrl": "https://mcp.synterai.com/mcp/directory"
+    }
+  }
+}
